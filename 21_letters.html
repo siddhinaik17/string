@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="hi"></h1>
+        <br>
+        <h1 id="hi1"></h1>
+    
+    <script>
+        let str="Python";
+        let str1=true;
+         for(let i=0;i<str.length;i++)
+         {
+           if(!((str[i]>='A' && str[i]<='Z')||(str[i]>='a' && str[i]<='z'))) 
+           {
+              str1=false;
+         }
+        }
+         if(str1)
+         {
+document.getElementById("hi").innerHTML="Contens only letters"
+         }
+  else
+           {
+              document.getElementById("hi1").innerHTML=" Not Contens only letters"
+
+           }
+    </script>
+</body>
+</html>
